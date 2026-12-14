@@ -17,7 +17,7 @@ I'm a Medical Informatics student at Wrocław University of Science and Technolo
 </picture>
 
 **right now I'm working on**
-- 🧬 bachelor's thesis: how SARS-CoV-2 RNA structure shapes mutation patterns across 500+ viral lineages. Mutations are mapped onto the genome-wide secondary structure to see which ones disrupt base pairs and which come in compensating pairs. Also covers ViennaRNA validation against SHAPE-MaP data, pseudoknots in the frameshifting element, and a 3D look at co-mutating pairs. PostgreSQL + Python + R, with a research website on the way
+- 🧬 bachelor's thesis: does the RNA structure of the SARS-CoV-2 genome limit which mutations persist as the virus evolves? Mutations across Pango lineages are traced through the lineage tree as independent events and tested against the genome's secondary structure: paired vs unpaired positions, helix interiors, compensating base pairs, fold disruption and long-range RNA–RNA contacts. PostgreSQL + Python + R
 - 💼 web development internship at Capgemini, working on a project in an agile team: React/TypeScript + Spring Boot, Jenkins CI/CD pipelines
 - 🔬 bioinformatics research internship at Hirszfeld Institute, Polish Academy of Sciences
 - 📱 many side projects
